@@ -1,0 +1,169 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    min-height: 100vh;
+}
+header {
+    background: linear-gradient(90deg, #ff512f 0%, #dd2476 100%);
+    color: #fff;
+    padding: 1.5rem 1rem;
+    text-align: center;
+    letter-spacing: 2px;
+    box-shadow: 0 2px 8px rgba(221,36,118,0.08);
+}
+main {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 2rem 5vw;
+    gap: 2rem;
+}
+#products-section {
+    flex: 2;
+    margin-right: 2rem;
+}
+.product-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 2rem;
+}
+.product {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.10);
+    padding: 1.5rem 1rem 1rem 1rem;
+    text-align: center;
+    transition: transform 0.2s, box-shadow 0.2s;
+    border: 1px solid #f1f1f1;
+    position: relative;
+}
+.product:hover {
+    transform: translateY(-6px) scale(1.03);
+    box-shadow: 0 8px 32px rgba(221,36,118,0.12);
+    border-color: #ffb6b9;
+}
+.product img {
+    max-width: 100%;
+    height: 150px;
+    object-fit: contain;
+    margin-bottom: 1rem;
+    border-radius: 8px;
+    background: #f9f9f9;
+}
+.product h3 {
+    margin: 0.5rem 0 0.2rem 0;
+    font-size: 1.2rem;
+    color: #222;
+}
+.product p {
+    color: #555;
+    font-size: 0.98rem;
+    margin: 0.2rem 0 0.7rem 0;
+}
+.product button {
+    background: linear-gradient(90deg, #ff512f 0%, #dd2476 100%);
+    color: #fff;
+    border: none;
+    padding: 0.6rem 1.2rem;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 500;
+    box-shadow: 0 2px 8px rgba(221,36,118,0.08);
+    transition: background 0.2s, transform 0.2s;
+}
+.product button:hover {
+    background: linear-gradient(90deg, #dd2476 0%, #ff512f 100%);
+    transform: scale(1.05);
+}
+#cart-section {
+    flex: 1;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.10);
+    padding: 1.5rem 1rem 1rem 1rem;
+    min-width: 300px;
+    max-width: 370px;
+    border: 1px solid #f1f1f1;
+    position: sticky;
+    top: 2rem;
+    height: fit-content;
+}
+#cart-section h2 {
+    color: #dd2476;
+    margin-bottom: 1rem;
+}
+#cart {
+    margin-bottom: 1rem;
+}
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.7rem;
+    background: #f9f9f9;
+    border-radius: 6px;
+    padding: 0.5rem 0.7rem;
+    box-shadow: 0 1px 4px rgba(221,36,118,0.04);
+}
+.cart-item span {
+    flex: 1;
+    color: #333;
+    font-size: 1rem;
+}
+.cart-item button {
+    background: #ff512f;
+    color: #fff;
+    border: none;
+    padding: 0.3rem 0.8rem;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-left: 0.5rem;
+    font-size: 0.95rem;
+    transition: background 0.2s;
+}
+.cart-item button:hover {
+    background: #dd2476;
+}
+#checkout-btn {
+    width: 100%;
+    padding: 0.8rem;
+    background: linear-gradient(90deg, #28a745 0%, #43e97b 100%);
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin-bottom: 0.7rem;
+    box-shadow: 0 2px 8px rgba(40,167,69,0.08);
+    transition: background 0.2s, transform 0.2s;
+}
+#checkout-btn:hover {
+    background: linear-gradient(90deg, #43e97b 0%, #38f9d7 100%);
+    transform: scale(1.03);
+}
+#checkout-message {
+    color: #28a745;
+    font-weight: bold;
+    text-align: center;
+    font-size: 1.1rem;
+    margin-top: 0.5rem;
+}
+@media (max-width: 900px) {
+    main {
+        flex-direction: column;
+        padding: 1rem;
+    }
+    #products-section {
+        margin-right: 0;
+        margin-bottom: 2rem;
+    }
+    #cart-section {
+        max-width: 100%;
+        position: static;
+        top: unset;
+    }
+} 
